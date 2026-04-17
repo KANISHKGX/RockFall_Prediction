@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "timestamp": "2026-02-19T10:30:00Z",
+    "request_id": "req-67890",
+    "version": "1.0",
+    "context": {
+      "user_id": "user-002",
+      "session_id": "session-xyz",
+      "device_type": "desktop"
+    }
+  },
+  "data": {
+    "test": "value"
+  }
+}

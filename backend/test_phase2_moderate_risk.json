@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "timestamp": "2024-01-15T10:30:00Z",
+    "request_id": "phase2-test-003",
+    "version": "1.0",
+    "context": {
+      "user_id": "user_123",
+      "session_id": "session_456",
+      "device_type": "sensor_array",
+      "location": {
+        "latitude": 0.45,
+        "longitude": 0.67,
+        "altitude": 0.23
+      }
+    }
+  },
+  "data": {
+    "failure_probability": 0.03,
+    "risk_category": "elevated_risk",
+    "fos_statistics": {
+      "mean_fos": 1.35,
+      "std_dev": 0.07,
+      "p10_fos": 1.15,
+      "p5_fos": 1.08
+    },
+    "fos_range": [1.05, 1.65],
+    "most_sensitive_factors": [
+      ["soil_moisture", 0.38],
+      ["slope_angle", 0.28],
+      ["rainfall", 0.18]
+    ],
+    "forecast": [
+      {"hour_ahead": 1, "predicted_risk": 0.032},
+      {"hour_ahead": 2, "predicted_risk": 0.035}
+    ]
+  }
+}

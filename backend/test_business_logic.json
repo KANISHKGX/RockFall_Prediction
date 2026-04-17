@@ -1,0 +1,23 @@
+{
+  "metadata": {
+    "timestamp": "2026-02-19T10:30:00Z",
+    "request_id": "req-business-001",
+    "version": "1.0",
+    "context": {
+      "user_id": "user-001",
+      "session_id": "session-abc",
+      "device_type": "mobile",
+      "location": {
+        "latitude": 0.5,
+        "longitude": 0.75,
+        "altitude": 0.3
+      }
+    }
+  },
+  "data": {
+    "anomaly_level": 0.8,
+    "risk_factor": 0.7,
+    "urgency": 0.9,
+    "data_quality": 0.85
+  }
+}

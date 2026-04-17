@@ -1,0 +1,20 @@
+{
+  "metadata": {
+    "timestamp": "2026-02-19T10:30:00Z",
+    "request_id": "req-99999",
+    "version": "1.0",
+    "context": {
+      "user_id": "user-003",
+      "session_id": "session-def",
+      "device_type": "tablet",
+      "location": {
+        "latitude": 1.5,
+        "longitude": 0.5,
+        "altitude": -0.2
+      }
+    }
+  },
+  "data": {
+    "test": "out of range"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "metadata": {
+    "timestamp": "2026-02-19T10:30:00Z",
+    "request_id": "edge-hr-lc-001",
+    "version": "1.0",
+    "context": {
+      "user_id": "user-edge-004",
+      "session_id": "session-edge-jkl",
+      "device_type": "sensor",
+      "location": {
+        "latitude": 0.5,
+        "longitude": 0.5,
+        "altitude": 0.5
+      }
+    }
+  },
+  "data": {
+    "anomaly_level": 0.85,
+    "risk_factor": 0.75,
+    "urgency": 0.9,
+    "data_quality": 0.2
+  }
+}

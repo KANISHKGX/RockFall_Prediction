@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "timestamp": "2026-02-19T12:00:00Z",
+    "request_id": "sim-req-001",
+    "version": "1.0",
+    "context": {
+      "user_id": "engineer-001",
+      "session_id": "session-sim-abc",
+      "device_type": "workstation",
+      "location": {
+        "latitude": 0.45,
+        "longitude": 0.67,
+        "altitude": 0.23
+      }
+    }
+  },
+  "data": {
+    "failure_probability": 0.15,
+    "risk_category": "moderate",
+    "fos_statistics": {
+      "mean_fos": 1.85,
+      "std_dev": 0.32,
+      "p10_fos": 1.45,
+      "p5_fos": 1.32
+    },
+    "fos_range": [1.2, 2.5],
+    "most_sensitive_factors": [
+      ["soil_cohesion", 0.45],
+      ["water_table_depth", 0.32],
+      ["slope_angle", 0.23]
+    ],
+    "forecast": [
+      {
+        "hour_ahead": 1,
+        "predicted_risk": 0.12
+      },
+      {
+        "hour_ahead": 6,
+        "predicted_risk": 0.18
+      },
+      {
+        "hour_ahead": 24,
+        "predicted_risk": 0.25
+      }
+    ]
+  }
+}

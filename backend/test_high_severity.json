@@ -1,0 +1,23 @@
+{
+  "metadata": {
+    "timestamp": "2026-02-19T10:30:00Z",
+    "request_id": "req-high-001",
+    "version": "1.0",
+    "context": {
+      "user_id": "user-005",
+      "session_id": "session-jkl",
+      "device_type": "server",
+      "location": {
+        "latitude": 0.7,
+        "longitude": 0.65,
+        "altitude": 0.75
+      }
+    }
+  },
+  "data": {
+    "anomaly_level": 0.7,
+    "risk_factor": 0.65,
+    "urgency": 0.72,
+    "data_quality": 0.8
+  }
+}

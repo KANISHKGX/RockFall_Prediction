@@ -1,0 +1,131 @@
+.historical-analysis {
+  animation: fadeIn 0.3s ease-out;
+}
+
+.form-group {
+  margin-bottom: 24px;
+}
+
+.form-group .form-label {
+  display: block;
+  font-weight: 500;
+  color: #374151;
+  margin-bottom: 8px;
+  font-size: 0.875rem;
+}
+
+.form-group .form-select {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 0.875rem;
+  background: white;
+  color: #111827;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.form-group .form-select:hover {
+  border-color: #9ca3af;
+}
+
+.form-group .form-select:focus {
+  outline: none;
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 3px #f0f4ff;
+}
+
+.historical-table {
+  margin-top: 28px;
+  overflow-x: auto;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  background: white;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.08);
+  width: 100%;
+}
+
+.historical-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.historical-table th {
+  background: #f9fafb;
+  padding: 16px 20px;
+  text-align: left;
+  font-weight: 700;
+  color: #374151;
+  border-bottom: 2px solid #e5e7eb;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.historical-table td {
+  padding: 16px 20px;
+  border-bottom: 1px solid #f3f4f6;
+  color: #4b5563;
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-align: left;
+}
+
+.historical-table tr:last-child td {
+  border-bottom: none;
+}
+
+.historical-table tbody tr {
+  transition: background 0.15s ease;
+}
+
+.historical-table tbody tr:hover {
+  background: #f9fafb;
+}
+
+.risk-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 6px;
+  color: white;
+  font-weight: 600;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.025em;
+}
+
+.risk-badge.risk-low {
+  background: #10b981;
+}
+
+.risk-badge.risk-moderate {
+  background: #f59e0b;
+}
+
+.risk-badge.risk-high {
+  background: #ef4444;
+}
+
+@media (max-width: 1024px) {
+  .historical-table {
+    font-size: 0.85rem;
+  }
+
+  .historical-table th,
+  .historical-table td {
+    padding: 12px 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .historical-table {
+    font-size: 0.8rem;
+  }
+
+  .historical-table th,
+  .historical-table td {
+    padding: 10px 12px;
+  }
+}

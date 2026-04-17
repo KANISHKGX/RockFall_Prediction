@@ -1,0 +1,23 @@
+{
+  "metadata": {
+    "timestamp": "2026-02-19T10:30:00Z",
+    "request_id": "req-medium-001",
+    "version": "1.0",
+    "context": {
+      "user_id": "user-004",
+      "session_id": "session-ghi",
+      "device_type": "laptop",
+      "location": {
+        "latitude": 0.45,
+        "longitude": 0.55,
+        "altitude": 0.5
+      }
+    }
+  },
+  "data": {
+    "anomaly_level": 0.5,
+    "risk_factor": 0.4,
+    "urgency": 0.45,
+    "data_quality": 0.7
+  }
+}

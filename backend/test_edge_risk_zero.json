@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "timestamp": "2026-02-19T10:30:00Z",
+    "request_id": "edge-risk-zero-001",
+    "version": "1.0",
+    "context": {
+      "user_id": "user-edge-001",
+      "session_id": "session-edge-abc",
+      "device_type": "sensor",
+      "location": {
+        "latitude": 0.5,
+        "longitude": 0.5,
+        "altitude": 0.5
+      }
+    }
+  },
+  "data": {
+    "anomaly_level": 0.9,
+    "risk_factor": 0.8,
+    "urgency": 0.95,
+    "data_quality": 0.9,
+    "risk_probability": 0.0
+  }
+}
